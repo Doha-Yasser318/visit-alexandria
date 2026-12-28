@@ -1,0 +1,75 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Places to Visit | Visit Alexandria</title>
+  <meta name="description" content="The best places to visit in Alexandria: Qaitbay Citadel, Bibliotheca Alexandrina, Montaza Gardens, Pompey's Pillar and more.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">Visit Alexandria</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">&#9776;</button>
+    <nav id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="places.html" class="active">Places</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">&#9790;</button>
+  </header>
+
+  <main class="container">
+    <h1>Places to Visit</h1>
+    <input type="search" id="placeSearch" placeholder="Search places..." aria-label="Search places">
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="history">History</button>
+      <button class="filter-btn" data-filter="nature">Nature</button>
+      <button class="filter-btn" data-filter="culture">Culture</button>
+    </div>
+
+    <div class="cards" id="placesList">
+      <article class="card place" data-category="history">
+        <img src="images/qaitbay.jpg" alt="Qaitbay Citadel">
+        <h3>Qaitbay Citadel</h3>
+        <p>A 15th century fortress built on the site of the ancient Lighthouse of Alexandria.</p>
+      </article>
+      <article class="card place" data-category="culture">
+        <img src="images/library.jpg" alt="Bibliotheca Alexandrina building">
+        <h3>Bibliotheca Alexandrina</h3>
+        <p>A modern library and cultural center honoring the ancient Great Library.</p>
+      </article>
+      <article class="card place" data-category="nature">
+        <img src="images/montaza.jpg" alt="Montaza Gardens and palace">
+        <h3>Montaza Gardens</h3>
+        <p>A large royal garden by the sea with palms, flowers and a beach.</p>
+      </article>
+      <article class="card place" data-category="history">
+        <img src="images/pompey.jpg" alt="Pompey's Pillar">
+        <h3>Pompey's Pillar</h3>
+        <p>A tall Roman column and one of the biggest ancient monuments in the city.</p>
+      </article>
+      <article class="card place" data-category="history">
+        <img src="images/catacombs.jpg" alt="Catacombs of Kom el Shoqafa">
+        <h3>Kom el Shoqafa Catacombs</h3>
+        <p>An underground burial site mixing Egyptian, Greek and Roman styles.</p>
+      </article>
+      <article class="card place" data-category="nature">
+        <img src="images/corniche.jpg" alt="Alexandria Corniche at sunset">
+        <h3>The Corniche</h3>
+        <p>A long seaside road, perfect for walking, cafes and sunsets.</p>
+      </article>
+    </div>
+    <p id="noResults" class="hidden">No places found.</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Visit Alexandria. Made by Doha Yasser.</p>
+    <p><a href="contact.html">Contact</a> | <a href="about.html">About</a></p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

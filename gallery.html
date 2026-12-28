@@ -1,0 +1,49 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Visit Alexandria</title>
+  <meta name="description" content="Photo gallery of Alexandria, Egypt: landmarks, sea, gardens and food.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">Visit Alexandria</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">&#9776;</button>
+    <nav id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="places.html">Places</a>
+      <a href="gallery.html" class="active">Gallery</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">&#9790;</button>
+  </header>
+
+  <main class="container">
+    <h1>Gallery</h1>
+    <p>Click any photo to see it bigger.</p>
+    <div class="gallery">
+      <img src="images/qaitbay.jpg" alt="Qaitbay Citadel">
+      <img src="images/library.jpg" alt="Bibliotheca Alexandrina">
+      <img src="images/montaza.jpg" alt="Montaza Gardens">
+      <img src="images/pompey.jpg" alt="Pompey's Pillar">
+      <img src="images/catacombs.jpg" alt="Kom el Shoqafa Catacombs">
+      <img src="images/corniche.jpg" alt="The Corniche at sunset">
+      <img src="images/food.jpg" alt="Alexandrian seafood">
+      <img src="images/hero.jpg" alt="Alexandria skyline by the sea">
+    </div>
+  </main>
+
+  <div class="lightbox hidden" id="lightbox">
+    <img id="lightboxImg" src="" alt="">
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Visit Alexandria. Made by Doha Yasser.</p>
+    <p><a href="contact.html">Contact</a> | <a href="about.html">About</a></p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
